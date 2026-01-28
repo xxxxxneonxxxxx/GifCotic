@@ -1,0 +1,24 @@
+.GifDetalsModal{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background: rgba(15,15,20,0.9);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 20px;
+    padding: 24px;
+    font-family: cursive;
+
+
+    box-shadow:
+            0 0 0 1px rgba(255,255,255,0.04),
+            0 0 25px rgba(140,1,250,0.35);
+}
+.GifDetalsOverlayModal{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+}
