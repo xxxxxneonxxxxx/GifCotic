@@ -1,13 +1,11 @@
-import {User} from "../model/types";
+import {User} from '../model/types';
 
-export type LoginResponce =
-    {
+export type LoginResponce = {
     user: User; // id: number; email: string;
     token: string;
 };
 
-export type ApiError =
-    {
+export type ApiError = {
     message: string;
     code?: number;
 };
@@ -24,8 +22,9 @@ export async function login (email: string, password: string): Promise<LoginResp
                 },
             body: JSON.stringify({email, password}),
         }
-    )
-    if (!response.ok){
+    );
+    if (!response.ok)
+    {
         const error: ApiError = await response.json();
         throw error;
     }

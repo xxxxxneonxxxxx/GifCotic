@@ -1,12 +1,21 @@
 import React from 'react';
 import Modal from 'react-modal';
+import RegistrationForm from './RegistrationForm';
+import './RegistrationModalStyle.css';
 Modal.setAppElement('#root');
 
-export default function RegistrationForm({isOpen, onClose}: any) {
+export default function RegistrationModal({isOpen, onClose}: any) {
     return (
-        <Modal isOpen={isOpen} onRequestClose={onClose}>
-            <h2>Regist</h2>
-            <RegistrationForm OnClose={onClose} />
+        <Modal
+            className="ModalContentRegistrationModal"
+            overlayClassName="ModalOverlayRegistrationModal"
+            isOpen={isOpen}
+            onRequestClose={onClose}
+        >
+            <label className={'titleRegistrationModal'}>Sign Up</label>
+            <label className={'textRegistrationModal'}>juas a minute and you are in</label>
+            <RegistrationForm/>
         </Modal>
+
     );
 }

@@ -1,0 +1,40 @@
+.left{
+    font-size: 48px;
+}
+.right{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.ButtonSignIn{
+    background-color: transparent;
+    color: gray;
+    border: gray solid 1px;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: color 0.3s, border 0.3s;
+    font-family: cursive;
+
+}
+.ButtonSignIn:hover{
+    color: lightgray;
+    border: lightgray solid 1px;
+}
+.ButtonRegistration{
+    background: #3F5EFB;
+    background: linear-gradient(37deg, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    background-size: 200%;
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 1s ease-in-out ;
+    font-family: cursive;
+
+}
+

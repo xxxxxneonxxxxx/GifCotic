@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import Modal from 'react-modal';
-import './GifDetalsModalStyle.css';
+import './GifDetailsModalStyle.css';
 
 import {useGifDetails} from '../model/useGifDetails';
 
@@ -30,10 +30,10 @@ export default function GifDetailsModal({id,isModalOpen,isModalClose}: Props)
             {error && <div style={{color: 'crimson'}}>{error}</div>}
             {details && (
                 <>
-                    <p className={'GifDetailsModalTitle'}>{details.name}</p>
+                    <label className={'GifDetailsModalTitle'}>{details.name}</label>
                     <img src={details.url}/>
                     <div>
-                        <p>{details.username}</p>
+                        <label>{details.username}</label>
                         <img src={details.userImg}/>
                     </div>
                 </>
